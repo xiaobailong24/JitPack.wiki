@@ -24,3 +24,31 @@
     android:layout_height="match_parent"
     android:visibility="invisible"/>
 ```
+
+```
+inboxLayoutListView.setBackgroundScrollView(inboxBackgroundScrollView);//绑定scrollview
+        inboxLayoutListView.setCloseDistance(10);
+        inboxLayoutListView.setAdapter(new BaseAdapter() {
+            @Override
+            public int getCount() {
+                return 20;
+            }
+
+            @Override
+            public Object getItem(int position) {
+                return null;
+            }
+
+            @Override
+            public long getItemId(int position) {
+                return position;
+            }
+
+            @Override
+            public View getView(int position, View convertView, ViewGroup parent) {
+                LayoutInflater inflater = getActivity().getLayoutInflater();
+                View view = inflater.inflate(R.layout.fragment_list_item, null);
+                return view;
+            }
+        });
+```
