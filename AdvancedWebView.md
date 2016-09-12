@@ -9,7 +9,7 @@
 ## Layout (XML)
 
 ```xml
-<im.delight.android.webview.AdvancedWebView
+<me.xiaobailong24.library.View.AdvancedWebView
     android:id="@+id/webview"
     android:layout_width="match_parent"
     android:layout_height="match_parent" />
