@@ -1,4 +1,6 @@
 # Usage
+
+layout(XML)
 ```
 <me.xiaobailong24.library.View.InboxBackgroundScrollView
             android:id="@+id/scroll"
@@ -25,7 +27,8 @@
     android:visibility="invisible"/>
 ```
 
-```
+## Activity (Java)
+```java
 inboxLayoutListView.setBackgroundScrollView(inboxBackgroundScrollView);//绑定scrollview
         inboxLayoutListView.setCloseDistance(10);
         inboxLayoutListView.setAdapter(new BaseAdapter() {
