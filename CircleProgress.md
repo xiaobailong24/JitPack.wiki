@@ -1,6 +1,8 @@
 # Usage
 
-```
+## Layout (XML)
+
+```xml
 <me.xiaobailong24.library.View.CircleProgress
     android:id="@+id/progress"
     android:layout_width="match_parent"
@@ -10,7 +12,9 @@
     circleprogress:color3="@android:color/holo_blue_light"/>
 ```
 
-```
+## Activity (Java)
+
+```java
 mProgressView.startAnim();
 
 mProgressView.stopAnim();
