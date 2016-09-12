@@ -1,6 +1,6 @@
 # Usage
 
-## layout(XML)
+## Layout(XML)
 ```
 <me.xiaobailong24.library.View.InboxBackgroundScrollView
             android:id="@+id/scroll"
