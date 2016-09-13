@@ -4,4 +4,6 @@
 
 ## [CircleProgress](https://github.com/xiaobailong24/JitPack/wiki/CircleProgress)
 
+##[CrashHandler](https://github.com/xiaobailong24/JitPack/wiki/CrashHandler)
+
 ## [InboxBackgroundScrollView & InboxLayoutListView](https://github.com/xiaobailong24/JitPack/wiki/InboxBackgroundScrollView-&-InboxLayoutListView)
