@@ -2,7 +2,7 @@
 
 ## [AdvancedWebView](https://github.com/xiaobailong24/JitPack/wiki/AdvancedWebView)
 
-## [AdvancedWebView](https://github.com/xiaobailong24/JitPack/wiki/BottomTab)
+## [BottomTab](https://github.com/xiaobailong24/JitPack/wiki/BottomTab)
 
 ## [CircleProgress](https://github.com/xiaobailong24/JitPack/wiki/CircleProgress)
 
